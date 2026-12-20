@@ -1,1 +1,34 @@
-<!DOCTYPE html><html><head><meta charset="UTF-8"><title>regex-guide</title><style>*{margin:0;padding:0}body{font-family:system-ui;background:#0d0d0d;color:#e0e0e0;display:grid;place-items:center;min-height:100vh}.card{background:#1a1a2e;padding:3rem;border-radius:1.5rem;text-align:center;border:1px solid #333;max-width:600px}h1{font-size:2.5rem;color:#e94560}p{color:#888}</style></head><body><div class="card"><h1>regex-guide</h1><p>Regex patterns lookaheads and backreferences</p></div></body></html>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>regex-guide</title>
+<meta name="description" content="Regex Guide">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body>
+<header><h1>regex-guide</h1>
+<p class="sub">Regex Guide &middot; 20 entries</p></header>
+<main><input id="q" type="search" placeholder="filter 20 entries...">
+<div class="grid">
+<article class="card" data-entry="^\d{3}-\d{3}-\d{4}$ us phone number"><h2><a href="entries/01-d-3-d-3-d-4.html">^\d{3}-\d{3}-\d{4}$</a></h2><p>US phone number</p></article>
+<article class="card" data-entry="^[\w.+-]+@[\w-]+\.[\w.]+$ loose email check"><h2><a href="entries/02-w-w-w.html">^[\w.+-]+@[\w-]+\.[\w.]+$</a></h2><p>loose email check</p></article>
+<article class="card" data-entry="https?://[^\s]+ grab urls from text"><h2><a href="entries/03-https-s.html">https?://[^\s]+</a></h2><p>grab URLs from text</p></article>
+<article class="card" data-entry="\b[a-fa-f0-9]{7,40}\b git sha"><h2><a href="entries/04-b-a-fa-f0-9-7-40-b.html">\b[A-Fa-f0-9]{7,40}\b</a></h2><p>git SHA</p></article>
+<article class="card" data-entry="(?&lt;=key=)[^&amp;]+ lookbehind value extraction"><h2><a href="entries/05-key.html">(?&lt;=key=)[^&amp;]+</a></h2><p>lookbehind value extraction</p></article>
+<article class="card" data-entry="(\w+)\s+\1 repeated word"><h2><a href="entries/06-w-s-1.html">(\w+)\s+\1</a></h2><p>repeated word</p></article>
+<article class="card" data-entry="^\s*$ blank line"><h2><a href="entries/07-s.html">^\s*$</a></h2><p>blank line</p></article>
+<article class="card" data-entry="&lt;([a-z][a-z0-9]*)\b[^&gt;]*&gt;(.*?)&lt;/\1&gt; matching html tag pair"><h2><a href="entries/08-a-z-a-z0-9-b-1.html">&lt;([a-z][a-z0-9]*)\b[^&gt;]*&gt;(.*?)&lt;/\1&gt;</a></h2><p>matching HTML tag pair</p></article>
+<article class="card" data-entry="\b(25[0-5]|2[0-4]\d|1?\d?\d)(\.(25[0-5]|2[0-4]\d|1?\d?\d)){3}\b ipv4 address"><h2><a href="entries/09-b-25-0-5-2-0-4-d-1-d-d-25-0-5-2-0-4-d-1-.html">\b(25[0-5]|2[0-4]\d|1?\d?\d)(\.(25[0-5]|2[0-4]\d|1?\d?\d)){3}\b</a></h2><p>IPv4 address</p></article>
+<article class="card" data-entry="\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01]) iso date"><h2><a href="entries/10-d-4-0-1-9-1-0-2-0-1-9-12-d-3-01.html">\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])</a></h2><p>ISO date</p></article>
+<article class="card" data-entry="[a-z]{2}\d{2}[a-z0-9]{1,30} iban-ish token"><h2><a href="entries/11-a-z-2-d-2-a-z0-9-1-30.html">[A-Z]{2}\d{2}[A-Z0-9]{1,30}</a></h2><p>IBAN-ish token</p></article>
+<article class="card" data-entry="(?:\+?1[-. ]?)?\(?\d{3}\)?[-. ]?\d{3}[-. ]?\d{4} flexible phone"><h2><a href="entries/12-1-d-3-d-3-d-4.html">(?:\+?1[-. ]?)?\(?\d{3}\)?[-. ]?\d{3}[-. ]?\d{4}</a></h2><p>flexible phone</p></article>
+<article class="card" data-entry="\$\{[^}]+\} shell variable placeholder"><h2><a href="entries/13-entry.html">\$\{[^}]+\}</a></h2><p>shell variable placeholder</p></article>
+<article class="card" data-entry="```[\s\s]*?``` fenced code block"><h2><a href="entries/14-s-s.html">```[\s\S]*?```</a></h2><p>fenced code block</p></article>
+<article class="card" data-entry="[ \t]+$ trailing whitespace"><h2><a href="entries/15-t.html">[ \t]+$</a></h2><p>trailing whitespace</p></article>
+<article class="card" data-entry="^(?!.*todo).*$ lines without todo"><h2><a href="entries/16-todo.html">^(?!.*TODO).*$</a></h2><p>lines without TODO</p></article>
+<article class="card" data-entry="(?i)error|warn(ing)? case-insensitive log levels"><h2><a href="entries/17-i-error-warn-ing.html">(?i)error|warn(ing)?</a></h2><p>case-insensitive log levels</p></article>
+<article class="card" data-entry="\b(\d{1,3}\.){3}\d{1,3}:\d{2,5}\b ip:port endpoint"><h2><a href="entries/18-b-d-1-3-3-d-1-3-d-2-5-b.html">\b(\d{1,3}\.){3}\d{1,3}:\d{2,5}\b</a></h2><p>ip:port endpoint</p></article>
+<article class="card" data-entry="^#+\s+(.+)$ markdown heading capture"><h2><a href="entries/19-s.html">^#+\s+(.+)$</a></h2><p>markdown heading capture</p></article>
+<article class="card" data-entry="([a-z])([a-z]) camelcase split point"><h2><a href="entries/20-a-z-a-z.html">([a-z])([A-Z])</a></h2><p>camelCase split point</p></article>
+</div></main>
+<footer>MIT licensed. No tracking, no dependencies.</footer>
+<script src="assets/app.js"></script></body></html>

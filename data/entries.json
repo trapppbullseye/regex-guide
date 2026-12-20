@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "title": "^\\d{3}-\\d{3}-\\d{4}$",
+    "slug": "01-d-3-d-3-d-4",
+    "body": "US phone number",
+    "meta": {
+      "command": "^\\d{3}-\\d{3}-\\d{4}$",
+      "what it does": "US phone number"
+    }
+  },
+  {
+    "id": 2,
+    "title": "^[\\w.+-]+@[\\w-]+\\.[\\w.]+$",
+    "slug": "02-w-w-w",
+    "body": "loose email check",
+    "meta": {
+      "command": "^[\\w.+-]+@[\\w-]+\\.[\\w.]+$",
+      "what it does": "loose email check"
+    }
+  },
+  {
+    "id": 3,
+    "title": "https?://[^\\s]+",
+    "slug": "03-https-s",
+    "body": "grab URLs from text",
+    "meta": {
+      "command": "https?://[^\\s]+",
+      "what it does": "grab URLs from text"
+    }
+  },
+  {
+    "id": 4,
+    "title": "\\b[A-Fa-f0-9]{7,40}\\b",
+    "slug": "04-b-a-fa-f0-9-7-40-b",
+    "body": "git SHA",
+    "meta": {
+      "command": "\\b[A-Fa-f0-9]{7,40}\\b",
+      "what it does": "git SHA"
+    }
+  },
+  {
+    "id": 5,
+    "title": "(?<=key=)[^&]+",
+    "slug": "05-key",
+    "body": "lookbehind value extraction",
+    "meta": {
+      "command": "(?<=key=)[^&]+",
+      "what it does": "lookbehind value extraction"
+    }
+  },
+  {
+    "id": 6,
+    "title": "(\\w+)\\s+\\1",
+    "slug": "06-w-s-1",
+    "body": "repeated word",
+    "meta": {
+      "command": "(\\w+)\\s+\\1",
+      "what it does": "repeated word"
+    }
+  },
+  {
+    "id": 7,
+    "title": "^\\s*$",
+    "slug": "07-s",
+    "body": "blank line",
+    "meta": {
+      "command": "^\\s*$",
+      "what it does": "blank line"
+    }
+  },
+  {
+    "id": 8,
+    "title": "<([a-z][a-z0-9]*)\\b[^>]*>(.*?)</\\1>",
+    "slug": "08-a-z-a-z0-9-b-1",
+    "body": "matching HTML tag pair",
+    "meta": {
+      "command": "<([a-z][a-z0-9]*)\\b[^>]*>(.*?)</\\1>",
+      "what it does": "matching HTML tag pair"
+    }
+  },
+  {
+    "id": 9,
+    "title": "\\b(25[0-5]|2[0-4]\\d|1?\\d?\\d)(\\.(25[0-5]|2[0-4]\\d|1?\\d?\\d)){3}\\b",
+    "slug": "09-b-25-0-5-2-0-4-d-1-d-d-25-0-5-2-0-4-d-1-",
+    "body": "IPv4 address",
+    "meta": {
+      "command": "\\b(25[0-5]|2[0-4]\\d|1?\\d?\\d)(\\.(25[0-5]|2[0-4]\\d|1?\\d?\\d)){3}\\b",
+      "what it does": "IPv4 address"
+    }
+  },
+  {
+    "id": 10,
+    "title": "\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])",
+    "slug": "10-d-4-0-1-9-1-0-2-0-1-9-12-d-3-01",
+    "body": "ISO date",
+    "meta": {
+      "command": "\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])",
+      "what it does": "ISO date"
+    }
+  },
+  {
+    "id": 11,
+    "title": "[A-Z]{2}\\d{2}[A-Z0-9]{1,30}",
+    "slug": "11-a-z-2-d-2-a-z0-9-1-30",
+    "body": "IBAN-ish token",
+    "meta": {
+      "command": "[A-Z]{2}\\d{2}[A-Z0-9]{1,30}",
+      "what it does": "IBAN-ish token"
+    }
+  },
+  {
+    "id": 12,
+    "title": "(?:\\+?1[-. ]?)?\\(?\\d{3}\\)?[-. ]?\\d{3}[-. ]?\\d{4}",
+    "slug": "12-1-d-3-d-3-d-4",
+    "body": "flexible phone",
+    "meta": {
+      "command": "(?:\\+?1[-. ]?)?\\(?\\d{3}\\)?[-. ]?\\d{3}[-. ]?\\d{4}",
+      "what it does": "flexible phone"
+    }
+  },
+  {
+    "id": 13,
+    "title": "\\$\\{[^}]+\\}",
+    "slug": "13-entry",
+    "body": "shell variable placeholder",
+    "meta": {
+      "command": "\\$\\{[^}]+\\}",
+      "what it does": "shell variable placeholder"
+    }
+  },
+  {
+    "id": 14,
+    "title": "```[\\s\\S]*?```",
+    "slug": "14-s-s",
+    "body": "fenced code block",
+    "meta": {
+      "command": "```[\\s\\S]*?```",
+      "what it does": "fenced code block"
+    }
+  },
+  {
+    "id": 15,
+    "title": "[ \\t]+$",
+    "slug": "15-t",
+    "body": "trailing whitespace",
+    "meta": {
+      "command": "[ \\t]+$",
+      "what it does": "trailing whitespace"
+    }
+  },
+  {
+    "id": 16,
+    "title": "^(?!.*TODO).*$",
+    "slug": "16-todo",
+    "body": "lines without TODO",
+    "meta": {
+      "command": "^(?!.*TODO).*$",
+      "what it does": "lines without TODO"
+    }
+  },
+  {
+    "id": 17,
+    "title": "(?i)error|warn(ing)?",
+    "slug": "17-i-error-warn-ing",
+    "body": "case-insensitive log levels",
+    "meta": {
+      "command": "(?i)error|warn(ing)?",
+      "what it does": "case-insensitive log levels"
+    }
+  },
+  {
+    "id": 18,
+    "title": "\\b(\\d{1,3}\\.){3}\\d{1,3}:\\d{2,5}\\b",
+    "slug": "18-b-d-1-3-3-d-1-3-d-2-5-b",
+    "body": "ip:port endpoint",
+    "meta": {
+      "command": "\\b(\\d{1,3}\\.){3}\\d{1,3}:\\d{2,5}\\b",
+      "what it does": "ip:port endpoint"
+    }
+  },
+  {
+    "id": 19,
+    "title": "^#+\\s+(.+)$",
+    "slug": "19-s",
+    "body": "markdown heading capture",
+    "meta": {
+      "command": "^#+\\s+(.+)$",
+      "what it does": "markdown heading capture"
+    }
+  },
+  {
+    "id": 20,
+    "title": "([a-z])([A-Z])",
+    "slug": "20-a-z-a-z",
+    "body": "camelCase split point",
+    "meta": {
+      "command": "([a-z])([A-Z])",
+      "what it does": "camelCase split point"
+    }
+  }
+]
